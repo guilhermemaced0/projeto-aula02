@@ -1,0 +1,38 @@
+body{
+    background-color: gray;
+}
+#nome{
+    height: 50px;
+    width: 450px;
+    border-radius: 15px;
+    text-align: center;
+}
+#email{
+    height: 50px;
+    width: 450px;
+    border-radius: 15px;
+    text-align: center;
+}
+#senha{
+    height: 50px;
+    width: 450px;
+    border-radius: 15px;
+    text-align: center;
+}  
+.input-group{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+label {
+    color: rgb(0, 0, 0);
+}
+.botaoenviar{
+    height: 50px;
+    width: 450px;
+    border-radius: 50px;
+    text-align: center;
+    background-color: #1877F2;
+    color: white;
+    flex-direction: column;
+}
